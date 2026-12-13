@@ -1,143 +1,265 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f4f7fb">
-  <meta name="description" content="Политика конфиденциальности игры Sudoku Journey для Android.">
-  <title>Политика конфиденциальности — Sudoku Journey</title>
+  <meta name="theme-color" content="#111a2b">
+  <meta name="description" content="Privacy Policy for Sudoku Journey, a free Android Sudoku puzzle game.">
+  <title>Privacy Policy — Sudoku Journey</title>
   <style>
     :root {
-      color-scheme: light;
-      --bg: #f4f7fb;
-      --paper: #ffffff;
-      --ink: #17243b;
-      --muted: #64748b;
-      --line: #e5eaf2;
-      --blue: #3478f6;
-      --blue-soft: #eaf1ff;
-      --gold: #f5a623;
-      --radius: 22px;
-      --shadow: 0 18px 55px rgba(28, 48, 82, .08);
+      color-scheme: dark;
+      --bg: #111a2b;
+      --panel: #18243a;
+      --panel-2: #1d2c46;
+      --text: #f3f7ff;
+      --muted: #aab8d0;
+      --blue: #3478df;
+      --blue-2: #2464c5;
+      --cyan: #57dfff;
+      --line: #30425f;
+      --glow: 0 0 24px rgba(48, 177, 255, .13);
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body {
       margin: 0;
-      padding: 40px 18px;
+      padding: 34px 18px 48px;
+      color: var(--text);
       background:
-        radial-gradient(circle at 12% 0%, rgba(52,120,246,.10), transparent 30rem),
+        radial-gradient(ellipse at 50% -15%, rgba(35, 112, 220, .25), transparent 38rem),
+        radial-gradient(ellipse at 100% 55%, rgba(28, 173, 220, .07), transparent 30rem),
         var(--bg);
-      color: var(--ink);
-      font: 16px/1.7 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font: 16px/1.72 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     }
-    .wrap { width: min(820px, 100%); margin: 0 auto; }
-    .top { text-align: center; margin: 0 auto 28px; }
-    .icon {
-      display: grid; place-items: center; width: 66px; height: 66px;
-      margin: 0 auto 16px; border-radius: 20px;
-      color: #fff; font-size: 30px; font-weight: 800;
-      background: linear-gradient(145deg, #4c91ff, #2361dc);
-      box-shadow: 0 10px 24px rgba(52,120,246,.25);
+    .page { width: min(850px, 100%); margin: 0 auto; }
+    .topbar { display: flex; justify-content: flex-end; margin-bottom: 18px; }
+    .language {
+      display: inline-flex; gap: 4px; padding: 4px;
+      border: 1px solid var(--line); border-radius: 12px;
+      background: rgba(24,36,58,.88);
     }
-    .top h1 { margin: 0; font-size: clamp(28px, 5vw, 40px); line-height: 1.15; letter-spacing: -.04em; }
-    .top p { margin: 10px 0 0; color: var(--muted); }
+    .language button {
+      border: 0; border-radius: 8px; padding: 8px 13px;
+      color: var(--muted); background: transparent; cursor: pointer;
+      font: 700 13px/1 system-ui, sans-serif; letter-spacing: .04em;
+    }
+    .language button.active {
+      color: white; background: var(--blue);
+      box-shadow: 0 3px 12px rgba(52,120,223,.3);
+    }
+    header { text-align: center; margin: 0 auto 28px; }
+    .app-icon {
+      display: block; width: 104px; height: 104px; object-fit: cover;
+      margin: 0 auto 17px; border-radius: 25px;
+      border: 1px solid rgba(112, 225, 255, .35);
+      box-shadow: 0 10px 32px rgba(0,0,0,.3), 0 0 25px rgba(55,195,255,.16);
+    }
+    h1 {
+      margin: 0; font-size: clamp(29px, 5vw, 42px);
+      line-height: 1.15; letter-spacing: -.035em;
+    }
+    .subtitle { margin: 9px 0 0; color: var(--muted); font-size: 15px; }
+    .accent-line {
+      width: 74px; height: 3px; margin: 19px auto 0;
+      border-radius: 5px; background: linear-gradient(90deg, var(--blue), var(--cyan));
+      box-shadow: 0 0 15px rgba(87,223,255,.45);
+    }
     main {
-      padding: clamp(24px, 5vw, 48px);
-      background: var(--paper); border: 1px solid rgba(226,232,240,.9);
-      border-radius: var(--radius); box-shadow: var(--shadow);
+      padding: clamp(23px, 5vw, 43px);
+      border: 1px solid #2b3c58;
+      border-radius: 22px;
+      background: linear-gradient(145deg, rgba(28,43,68,.98), rgba(21,32,51,.98));
+      box-shadow: var(--glow), 0 22px 65px rgba(0,0,0,.22);
     }
-    .notice {
-      display: flex; gap: 14px; align-items: flex-start;
-      padding: 17px 18px; margin: 0 0 30px;
-      background: var(--blue-soft); border: 1px solid #d9e6ff;
-      border-radius: 16px;
+    .intro {
+      padding: 18px 20px; margin-bottom: 28px;
+      border: 1px solid rgba(87,223,255,.24);
+      border-left: 3px solid var(--cyan);
+      border-radius: 13px;
+      background: rgba(38,105,173,.13);
     }
-    .notice .mark { color: var(--blue); font-size: 21px; line-height: 1.4; }
-    .notice p { margin: 0; }
-    h2 { margin: 30px 0 9px; font-size: 20px; line-height: 1.35; letter-spacing: -.02em; }
+    .intro p { margin: 0; }
+    .updated { margin: 0 0 25px; color: var(--muted); font-size: 13px; }
+    h2 {
+      margin: 29px 0 8px; color: #eaf5ff;
+      font-size: 19px; line-height: 1.35; letter-spacing: -.015em;
+    }
     h2:first-of-type { margin-top: 0; }
     p { margin: 8px 0 12px; }
-    ul { margin: 8px 0 14px; padding-left: 22px; }
+    ul { margin: 8px 0 14px; padding-left: 23px; }
     li { padding: 3px 0; }
-    a { color: #2468df; text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .muted { color: var(--muted); }
-    .footer {
-      padding: 22px 10px 0; text-align: center; color: var(--muted); font-size: 13px;
+    li::marker { color: var(--cyan); }
+    a { color: #78cfff; text-decoration: none; }
+    a:hover { color: white; text-decoration: underline; }
+    .contact {
+      display: inline-block; margin-top: 3px; padding: 9px 14px;
+      border: 1px solid rgba(87,223,255,.25); border-radius: 10px;
+      background: rgba(52,120,223,.14);
     }
+    footer { padding: 22px 8px 0; text-align: center; color: #8293af; font-size: 13px; }
+    [hidden] { display: none !important; }
     @media (max-width: 520px) {
-      body { padding: 26px 12px; }
-      main { border-radius: 18px; }
+      body { padding: 20px 11px 32px; }
+      main { border-radius: 17px; }
+      .app-icon { width: 88px; height: 88px; border-radius: 21px; }
     }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <header class="top">
-      <div class="icon" aria-hidden="true">9</div>
-      <h1>Политика конфиденциальности</h1>
-      <p>Sudoku Journey · Android</p>
+  <div class="page">
+    <div class="topbar">
+      <nav class="language" aria-label="Language">
+        <button type="button" id="enButton" class="active" aria-pressed="true">EN</button>
+        <button type="button" id="ruButton" aria-pressed="false">RU</button>
+      </nav>
+    </div>
+
+    <header>
+      <img class="app-icon" src="sudoku-icon.webp" alt="Sudoku Journey app icon"
+           onerror="this.style.display='none'">
+      <h1 id="pageTitle">Privacy Policy</h1>
+      <p class="subtitle">Sudoku Journey · Android Sudoku Puzzle</p>
+      <div class="accent-line"></div>
     </header>
 
     <main>
-      <div class="notice">
-        <span class="mark" aria-hidden="true">●</span>
-        <p><strong>Коротко:</strong> Sudoku Journey — обычная игра-головоломка. Для игры не нужно создавать аккаунт, регистрироваться или указывать имя, электронную почту, номер телефона либо другие контактные данные. В приложении показывается реклама Яндекса.</p>
-      </div>
+      <section id="english">
+        <div class="intro">
+          <p><strong>In short:</strong> Sudoku Journey is a straightforward Sudoku puzzle game. You can play without creating an account or registering. The app does not ask you for your name, email address, phone number, or other contact details. The app displays advertisements provided by Yandex.</p>
+        </div>
+        <p class="updated">Effective date: December 13, 2026</p>
 
-      <p class="muted">Дата вступления в силу: 13 декабря 2026 года</p>
+        <h2>1. Introduction</h2>
+        <p>This Privacy Policy explains how information may be processed when you use Sudoku Journey (the “App”), an Android Sudoku puzzle game. We aim to keep data collection to a minimum. No personal details are required to access the gameplay.</p>
 
-      <h2>1. Общие положения</h2>
-      <p>Настоящая Политика описывает обработку данных при использовании мобильной игры Sudoku Journey (далее — «Приложение»). Мы стремимся собирать минимально необходимую информацию и не запрашиваем у пользователя персональные данные для доступа к игровому процессу.</p>
+        <h2>2. Information We Do Not Request</h2>
+        <p>The App does not require registration or an account and does not directly ask you to provide:</p>
+        <ul>
+          <li>your name or username;</li>
+          <li>your email address or phone number;</li>
+          <li>your home or postal address;</li>
+          <li>payment or bank card details.</li>
+        </ul>
 
-      <h2>2. Данные, которые мы не запрашиваем</h2>
-      <p>Приложение не предлагает регистрацию или создание учётной записи и напрямую не запрашивает:</p>
-      <ul>
-        <li>имя, фамилию или псевдоним;</li>
-        <li>адрес электронной почты и номер телефона;</li>
-        <li>домашний или почтовый адрес;</li>
-        <li>платёжные данные.</li>
-      </ul>
+        <h2>3. Advertising and Third-Party Services</h2>
+        <p>The App uses the <strong>Yandex Mobile Ads SDK</strong> to display advertisements. The SDK is provided by YANDEX LLC and may automatically process technical and advertising-related information needed to serve ads, limit ad frequency, prevent invalid activity, and measure advertising performance.</p>
+        <p>Depending on the SDK configuration, device settings, and applicable permissions, this information may include:</p>
+        <ul>
+          <li>IP address;</li>
+          <li>Android advertising ID and other device identifiers;</li>
+          <li>device model, operating system version, and technical characteristics;</li>
+          <li>internet connection type and certain SIM-card information;</li>
+          <li>information about interactions with advertisements.</li>
+        </ul>
+        <p>According to Yandex documentation, precise and approximate location data is not collected by the SDK by default. Location data may be transmitted only if the SDK is separately configured for this purpose and the required permissions and user consent are in place.</p>
+        <p>Yandex processes such information under its own policies:</p>
+        <ul>
+          <li><a href="https://yandex.com/legal/confidential/" target="_blank" rel="noopener noreferrer">Yandex Privacy Policy</a>;</li>
+          <li><a href="https://yandex.com/legal/international_ads_privacy_policy/" target="_blank" rel="noopener noreferrer">Yandex Advertising Privacy Policy</a>.</li>
+        </ul>
 
-      <h2>3. Реклама и сторонние сервисы</h2>
-      <p>В Приложении используется <strong>Yandex Mobile Ads SDK</strong> для показа рекламы. SDK предоставляется ООО «ЯНДЕКС» и может автоматически обрабатывать технические данные, необходимые для показа, ограничения частоты и оценки эффективности рекламы.</p>
-      <p>В зависимости от настроек SDK и разрешений устройства к таким данным могут относиться:</p>
-      <ul>
-        <li>IP-адрес;</li>
-        <li>рекламный идентификатор Android и другие идентификаторы устройства;</li>
-        <li>модель устройства, версия операционной системы и технические параметры;</li>
-        <li>тип интернет-соединения и некоторые сведения о SIM-карте;</li>
-        <li>сведения о взаимодействии с рекламными материалами.</li>
-      </ul>
-      <p>Согласно документации Яндекса, точное и приблизительное местоположение не собирается SDK по умолчанию. Передача местоположения возможна только при отдельной настройке SDK и наличии необходимых разрешений и согласия пользователя.</p>
-      <p>Эти сведения обрабатываются Яндексом в соответствии с его собственными документами:</p>
-      <ul>
-        <li><a href="https://yandex.ru/legal/confidential/" target="_blank" rel="noopener noreferrer">Политика конфиденциальности Яндекса</a>;</li>
-        <li><a href="https://yandex.com/legal/international_ads_privacy_policy/" target="_blank" rel="noopener noreferrer">Политика конфиденциальности рекламы Яндекса</a>.</li>
-      </ul>
+        <h2>4. How Information Is Used</h2>
+        <p>Information processed by the advertising SDK is used by its provider to deliver advertising features, select and display ads, prevent invalid advertising activity, and measure ad performance. The App developer does not use this information to identify players personally.</p>
 
-      <h2>4. Для чего используются данные</h2>
-      <p>Технические данные, обрабатываемые рекламным SDK, используются его поставщиком для предоставления рекламных функций, подбора и показа объявлений, предотвращения недействительных рекламных действий и оценки эффективности рекламы. Разработчик Приложения не использует эти данные для установления личности пользователя.</p>
+        <h2>5. Data Storage</h2>
+        <p>The App does not create user accounts or maintain its own database of players’ personal information. Information that may be processed by the advertising SDK is subject to the provider’s policies and retention practices.</p>
 
-      <h2>5. Хранение данных</h2>
-      <p>Мы не создаём пользовательские аккаунты и не ведём собственную базу персональных данных игроков. Данные, которые могут обрабатываться рекламным SDK, регулируются политиками и сроками хранения соответствующего поставщика.</p>
+        <h2>6. Device Permissions</h2>
+        <p>The App does not request access to your contacts, camera, microphone, or precise location for normal gameplay. An internet connection is needed to load advertisements.</p>
 
-      <h2>6. Разрешения устройства</h2>
-      <p>Игра не запрашивает разрешение на доступ к контактам, камере, микрофону или точному местоположению для обычного игрового процесса. Для загрузки рекламы требуется сетевое соединение.</p>
+        <h2>7. Children’s Privacy</h2>
+        <p>The App does not ask users to provide personal information. If you believe that information relating to a child has been processed inappropriately, please contact the developer using the email address below.</p>
 
-      <h2>7. Конфиденциальность детей</h2>
-      <p>Приложение не запрашивает у пользователей личную информацию. Если вы считаете, что данные ребёнка обрабатываются с нарушением применимых требований, свяжитесь с разработчиком по адресу ниже.</p>
+        <h2>8. Changes to This Policy</h2>
+        <p>This Privacy Policy may be updated if the App’s features, advertising integration, or applicable legal requirements change. The latest version will be published on this page. The effective date is shown at the beginning of the policy.</p>
 
-      <h2>8. Изменения политики</h2>
-      <p>Политика может обновляться при изменении функций Приложения, рекламной интеграции или требований законодательства. Актуальная версия всегда публикуется на этой странице. Дата последнего обновления указана в начале документа.</p>
+        <h2>9. Contact</h2>
+        <p>If you have questions about this Privacy Policy, contact the developer:</p>
+        <a class="contact" href="mailto:Alexey.panda@gmail.com">Alexey.panda@gmail.com</a>
+      </section>
 
-      <h2>9. Контакты</h2>
-      <p>По вопросам, связанным с этой Политикой конфиденциальности, можно написать разработчику:</p>
-      <p><a href="mailto:Alexey.panda@gmail.com">Alexey.panda@gmail.com</a></p>
+      <section id="russian" hidden>
+        <div class="intro">
+          <p><strong>Коротко:</strong> Sudoku Journey — простая игра-головоломка судоку. Для игры не нужно создавать аккаунт или регистрироваться. Приложение не запрашивает имя, электронную почту, номер телефона и другие контактные данные. В приложении показывается реклама Яндекса.</p>
+        </div>
+        <p class="updated">Дата вступления в силу: 13 декабря 2026 года</p>
+
+        <h2>1. Общие положения</h2>
+        <p>Настоящая Политика описывает обработку данных при использовании Sudoku Journey («Приложение») — игры судоку для Android. Мы стремимся свести сбор данных к минимуму. Для доступа к игровому процессу не требуется предоставлять персональные данные.</p>
+
+        <h2>2. Какие данные мы не запрашиваем</h2>
+        <p>Приложение не требует регистрации или создания аккаунта и напрямую не запрашивает:</p>
+        <ul>
+          <li>имя или псевдоним;</li>
+          <li>адрес электронной почты или номер телефона;</li>
+          <li>домашний или почтовый адрес;</li>
+          <li>платёжные данные или данные банковской карты.</li>
+        </ul>
+
+        <h2>3. Реклама и сторонние сервисы</h2>
+        <p>В Приложении используется <strong>Yandex Mobile Ads SDK</strong> для показа рекламы. SDK предоставляется ООО «ЯНДЕКС» и может автоматически обрабатывать технические и рекламные сведения, необходимые для показа рекламы, ограничения её частоты, предотвращения недействительных действий и оценки эффективности рекламы.</p>
+        <p>В зависимости от конфигурации SDK, настроек устройства и выданных разрешений эти сведения могут включать:</p>
+        <ul>
+          <li>IP-адрес;</li>
+          <li>рекламный идентификатор Android и другие идентификаторы устройства;</li>
+          <li>модель устройства, версию операционной системы и технические характеристики;</li>
+          <li>тип интернет-соединения и некоторые сведения о SIM-карте;</li>
+          <li>сведения о взаимодействии с рекламой.</li>
+        </ul>
+        <p>Согласно документации Яндекса, точное и приблизительное местоположение не собирается SDK по умолчанию. Передача местоположения возможна, только если SDK отдельно настроен для этой цели и имеются необходимые разрешения и согласие пользователя.</p>
+        <p>Яндекс обрабатывает такие сведения в соответствии со своими документами:</p>
+        <ul>
+          <li><a href="https://yandex.ru/legal/confidential/" target="_blank" rel="noopener noreferrer">Политика конфиденциальности Яндекса</a>;</li>
+          <li><a href="https://yandex.com/legal/international_ads_privacy_policy/" target="_blank" rel="noopener noreferrer">Политика конфиденциальности рекламы Яндекса</a>.</li>
+        </ul>
+
+        <h2>4. Использование информации</h2>
+        <p>Сведения, обрабатываемые рекламным SDK, используются его поставщиком для работы рекламных функций, подбора и показа объявлений, предотвращения недействительных рекламных действий и оценки эффективности рекламы. Разработчик Приложения не использует эти сведения для установления личности игроков.</p>
+
+        <h2>5. Хранение данных</h2>
+        <p>Приложение не создаёт пользовательские аккаунты и не ведёт собственную базу персональных данных игроков. Сведения, которые могут обрабатываться рекламным SDK, регулируются политиками и сроками хранения соответствующего поставщика.</p>
+
+        <h2>6. Разрешения устройства</h2>
+        <p>Для обычного игрового процесса Приложение не запрашивает доступ к контактам, камере, микрофону или точному местоположению. Для загрузки рекламы требуется подключение к интернету.</p>
+
+        <h2>7. Конфиденциальность детей</h2>
+        <p>Приложение не просит пользователей предоставлять персональную информацию. Если вы считаете, что сведения о ребёнке обрабатываются ненадлежащим образом, свяжитесь с разработчиком по указанному ниже адресу.</p>
+
+        <h2>8. Изменения политики</h2>
+        <p>Политика может обновляться при изменении функций Приложения, рекламной интеграции или требований законодательства. Актуальная версия публикуется на этой странице. Дата вступления в силу указана в начале документа.</p>
+
+        <h2>9. Контакты</h2>
+        <p>По вопросам, связанным с настоящей Политикой конфиденциальности, можно написать разработчику:</p>
+        <a class="contact" href="mailto:Alexey.panda@gmail.com">Alexey.panda@gmail.com</a>
+      </section>
     </main>
-
-    <footer class="footer">© 2026 Sudoku Journey</footer>
+    <footer>© 2026 Sudoku Journey</footer>
   </div>
+
+  <script>
+    const enButton = document.getElementById('enButton');
+    const ruButton = document.getElementById('ruButton');
+    const english = document.getElementById('english');
+    const russian = document.getElementById('russian');
+    const pageTitle = document.getElementById('pageTitle');
+
+    function setLanguage(language) {
+      const isEnglish = language === 'en';
+      english.hidden = !isEnglish;
+      russian.hidden = isEnglish;
+      enButton.classList.toggle('active', isEnglish);
+      ruButton.classList.toggle('active', !isEnglish);
+      enButton.setAttribute('aria-pressed', String(isEnglish));
+      ruButton.setAttribute('aria-pressed', String(!isEnglish));
+      pageTitle.textContent = isEnglish ? 'Privacy Policy' : 'Политика конфиденциальности';
+      document.documentElement.lang = language;
+      document.title = isEnglish
+        ? 'Privacy Policy — Sudoku Journey'
+        : 'Политика конфиденциальности — Sudoku Journey';
+    }
+    enButton.addEventListener('click', () => setLanguage('en'));
+    ruButton.addEventListener('click', () => setLanguage('ru'));
+  </script>
 </body>
 </html>
